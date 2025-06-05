@@ -16,10 +16,21 @@ Welcome to the UnityStudy wiki!
 
 ## Unity 구조
 ### 별개의 GameObject 간의 상호 작용 방법들
-예를 들어 좀비가 사람을 물면 사람이 데미지를 입는 코드를 작성하려고 한다.
+예를 들어 좀비에 사람이 닿으면 사람이 데미지를 입는 코드를 작성하려고 한다.
 어떻게 할 것인가?
 * Findobject로 직접 호출
 * Event, listner 사용
 * Collider 사용
+```c#
+// Collider에 isTrigger가 체크 되어있지 않는 other gameobject와 충돌한 경우 호출되는 함수
+private void OnCollisionEnter(Collider other)
+{
+  // 충돌한 other gameobject 및 component를 가져올 수 있음
+  LivingEntity livingEntity = collision.gameObject.GetComponent<LivingEntity>()
+
+  // other object가 누군지 모르는 상태로 데미지를 주는 코드를 작성 할 수 있음
+  if (livingEntity != null) livingEntity.hurt();
+}
+```
 
 ### 부모 자식 관계의 GameObject간의 상호 작용 방법
