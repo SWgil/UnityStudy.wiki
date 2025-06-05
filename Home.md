@@ -26,7 +26,7 @@ Welcome to the UnityStudy wiki!
 private void OnCollisionEnter(Collider other)
 {
   // 충돌한 other gameobject 및 component를 가져올 수 있기 때문에
-  // other object가 누군지 모르는 상태로 데미지를 주는 코드를 작성 할 수 있음
+  // other object에 직접 의존하지 않고 데미지를 주는 코드를 작성 할 수 있음
   LivingEntity livingEntity = collision.gameObject.GetComponent<LivingEntity>()
 
   if (livingEntity != null) livingEntity.hurt();
