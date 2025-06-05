@@ -25,10 +25,10 @@ Welcome to the UnityStudy wiki!
 // Collider에 isTrigger가 체크 되어있지 않는 other gameobject와 충돌한 경우 호출되는 함수
 private void OnCollisionEnter(Collider other)
 {
-  // 충돌한 other gameobject 및 component를 가져올 수 있음
+  // 충돌한 other gameobject 및 component를 가져올 수 있기 때문에
+  // other object가 누군지 모르는 상태로 데미지를 주는 코드를 작성 할 수 있음
   LivingEntity livingEntity = collision.gameObject.GetComponent<LivingEntity>()
 
-  // other object가 누군지 모르는 상태로 데미지를 주는 코드를 작성 할 수 있음
   if (livingEntity != null) livingEntity.hurt();
 }
 ```
