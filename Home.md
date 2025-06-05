@@ -35,6 +35,7 @@ private void OnCollisionEnter(Collider other)
 ```
 
 ### 부모 자식 관계의 GameObject간의 상호 작용 방법
+### Singleton obejct (ex) Manager)와 Gameobject간의 상호 작용 방법
 
 ## Unity 형상 관리
 ### 충돌을 최소화 하면서 unity scene을 관리하는 방법
