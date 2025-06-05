@@ -15,9 +15,11 @@ Welcome to the UnityStudy wiki!
 
 
 ## Unity 구조
-### GameObject 간의 상호 작용 방법들
+### 별개의 GameObject 간의 상호 작용 방법들
 예를 들어 좀비가 사람을 물면 사람이 데미지를 입는 코드를 작성하려고 한다.
 어떻게 할 것인가?
 * Findobject로 직접 호출
 * Event, listner 사용
 * Collider 사용
+
+### 부모 자식 관계의 GameObject간의 상호 작용 방법
