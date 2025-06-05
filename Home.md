@@ -35,3 +35,8 @@ private void OnCollisionEnter(Collider other)
 ```
 
 ### 부모 자식 관계의 GameObject간의 상호 작용 방법
+
+## Unity 형상 관리
+### 충돌을 최소화 하면서 unity scene을 관리하는 방법
+* 테스트용 scene은 각자 관리한다?
+* 애초에 테스트용 scene은 stage하지 않는다?
