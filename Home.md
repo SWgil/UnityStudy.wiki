@@ -17,6 +17,9 @@ private 멤버 변수를 inspector 상에서 노출 및 편집 가능하게 하�
 ### [HideInInspector]
 반대로 public 멤버 변수를 inspector 상에서 숨기기 위해서 사용
 
+### null check
+
+
 ## Unity 구조
 ### 별개의 GameObject 간의 상호 작용 방법들, 의존성을 갖는 방법들
 예를 들어 좀비에 사람이 닿으면 사람이 데미지를 입는 코드를 작성하려고 한다.
