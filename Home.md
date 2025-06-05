@@ -12,7 +12,8 @@ Welcome to the UnityStudy wiki!
 * 기본적으로 singlethread로 동작하는지?
 * GameObject들의 Update 호출 순서는?
 * Manager를 Singleton으로 자주 사용하게 되는데 multithread 이슈는 없는지?
-
+### [Serializable]
+private 멤버 변수를 inspector 상에서 노출 및 편집 가능하게 하기 위해서 사용
 
 ## Unity 구조
 ### 별개의 GameObject 간의 상호 작용 방법들, 의존성을 갖는 방법들
