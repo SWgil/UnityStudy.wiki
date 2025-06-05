@@ -15,7 +15,7 @@ Welcome to the UnityStudy wiki!
 
 
 ## Unity 구조
-### 별개의 GameObject 간의 상호 작용 방법들
+### 별개의 GameObject 간의 상호 작용 방법들, 의존성을 갖는 방법들
 예를 들어 좀비에 사람이 닿으면 사람이 데미지를 입는 코드를 작성하려고 한다.
 어떻게 할 것인가?
 * Findobject로 직접 호출
