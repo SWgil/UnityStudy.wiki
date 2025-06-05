@@ -38,6 +38,13 @@ private void OnCollisionEnter(Collider other)
 
 ### 부모 자식 관계의 GameObject간의 상호 작용 방법
 ### Singleton obejct (ex) Manager)와 Gameobject간의 상호 작용 방법
+```c#
+// Singleton에 직접 접근해서 호출. Singleton class의 public method를 잘 정의해서 캡슐화하는게 중요
+// 어떤 gameobject에서 어떤 singleton에 접근할 지 일관성 있는 패턴으로 정의
+UIManager.Instance.UpdateLifeText(lifeRemains);
+```
+
+### State 구조
 
 ## Unity 형상 관리
 ### 충돌을 최소화 하면서 unity scene을 관리하는 방법
