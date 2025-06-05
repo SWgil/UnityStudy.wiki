@@ -15,4 +15,4 @@ Welcome to the UnityStudy wiki!
 
 
 ## Unity 구조
-### 의존성을 줄이는 방법들
+### GameObject 간의 상호 작용 방법들
